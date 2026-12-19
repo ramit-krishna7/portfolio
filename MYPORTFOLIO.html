@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramit Krishna | Portfolio</title>
+  <link rel="stylesheet" href="MYPORTFOLIO.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Ramit<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="themeBtn" class="round-btn">🌙</button>
+      <button id="menuBtn" class="round-btn menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="small-title">Hello, I'm</p>
+      <h1>Ramit Krishna</h1>
+      <h2>I'm an <span id="typing"></span><span class="cursor">|</span></h2>
+      <p class="hero-desc">
+        B.Tech Computer Science student at Lovely Professional University. I like maths,
+        algorithms and building things with code. Right now I am learning Python, data
+        and machine learning.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-fill">View Projects</a>
+        <a href="#contact" class="btn btn-line">Contact Me</a>
+      </div>
+      <div class="social">
+        <a href="https://github.com/ramit-krishna7" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ramit-krishna-90883b445" target="_blank">LinkedIn</a>
+        <a href="mailto:ramitkrishna334@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-box">
+        <img src="photo.jpg" alt="Ramit Krishna" id="photo">
+        <div class="photo-text" id="photoText">RK</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2 class="title">About <span>Me</span></h2>
+    <div class="about-box">
+      <div class="about-text reveal">
+        <p>
+          I am a first year B.Tech student in Computer Science and Engineering at
+          Lovely Professional University, Punjab. I enjoy connecting a maths idea with
+          working code and I want to understand why a model works, not just use a library.
+        </p>
+        <p>
+          My goal is to become an AI / Machine Learning engineer or a data analyst. I am
+          learning Machine Learning, RAG, Generative AI, AI Agents, SQL and Power BI, and
+          I am building an AI based consulting system for students.
+        </p>
+        <p>
+          My target is an 8.5 to 9 CGPA while I keep building my technology skills.
+        </p>
+        <a href="https://www.linkedin.com/in/ramit-krishna-90883b445" target="_blank" class="btn btn-fill">Connect on LinkedIn</a>
+      </div>
+      <div class="numbers reveal">
+        <div class="number-card"><h3>3</h3><p>Projects</p></div>
+        <div class="number-card"><h3>2</h3><p>Certificates</p></div>
+        <div class="number-card"><h3>1</h3><p>Hackathon</p></div>
+        <div class="number-card"><h3>4</h3><p>Languages</p></div>
+      </div>
+    </div>
+  </section>
+
+
+
+   <section id="skills" class="section dark-bg">
+    <h2 class="title">My <span>Skills</span></h2>
+    <div class="skill-grid">
+      <div class="card reveal">
+        <h3>Languages</h3>
+        <div class="tags"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+      </div>
+      <div class="card reveal">
+        <h3>Backend</h3>
+        <div class="tags"><span>Node.js</span></div>
+      </div>
+      <div class="card reveal">
+        <h3>Tools and Platforms</h3>
+        <div class="tags"><span>GitHub</span><span>Wokwi</span></div>
+      </div>
+      <div class="card reveal">
+        <h3>Soft Skills</h3>
+        <div class="tags"><span>Analytical Thinking</span><span>Data Storytelling</span><span>Communication</span></div>
+      </div>
+      <div class="card full reveal">
+        <h3>Currently Learning</h3>
+        <div class="tags green">
+          <span>Machine Learning</span><span>RAG</span><span>Generative AI</span>
+          <span>AI Agents</span><span>SQL</span><span>Power BI</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="title">My <span>Projects</span></h2>
+
+
+    <div class="filter-row">
+      <button class="filter active" data-type="all">All</button>
+      <button class="filter" data-type="web">Web</button>
+      <button class="filter" data-type="iot">IoT</button>
+      <button class="filter" data-type="ai">AI</button>
+    </div>
+
+
+    <div class="project-grid">
+      <div class="card project reveal" data-type="web">
+        <span class="label">Web</span>
+        <h3>CampusConnect: Event Management System</h3>
+        <p>
+          An event management and registration website with event search, categories,
+          an event calendar, and forms for students and organizers.
+        </p>
+        <div class="tags small"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a href="https://anjanaaas.github.io/campusconnect/" target="_blank" class="link">Live Demo</a>
+      </div>
+
+
+      <div class="card project reveal" data-type="iot">
+        <span class="label">IoT &middot; Nov 2026</span>
+        <h3>Predictive Maintenance Node for Industrial Motors</h3>
+        <p>
+          ECE-120 group project that gives an early alert before a motor fails. Built on
+          Wokwi with an ESP32, MPU6050 for vibration, DS18B20 for temperature and ACS712
+          for current.
+        </p>
+        <div class="tags small"><span>ESP32</span><span>MPU6050</span><span>DS18B20</span><span>ACS712</span></div>
+      </div>
+
+
+      <div class="card project reveal" data-type="ai">
+        <span class="label">AI &middot; Ongoing</span>
+        <h3>AI-Based Consulting System for Students</h3>
+        <p>
+          An AI based system that gives consulting and guidance to students. Still in
+          development.
+        </p>
+        <div class="tags small"><span>AI</span><span>Python</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="certificates" class="section dark-bg">
+    <h2 class="title">Certificates and <span>Achievements</span></h2>
+
+    <div class="cert-grid">
+      <div class="card cert reveal">
+        <h3>AI for Data Analysis</h3>
+        <p>Google via Coursera, 5 Nov 2026</p>
+        <a href="https://coursera.org/verify/32EJFXWWLJNM" target="_blank" class="link">Verify certificate</a>
+      </div>
+      <div class="card cert reveal">
+        <h3>Start Writing Prompts like a Pro</h3>
+        <p>Google via Coursera, 5 Nov 2026</p>
+        <a href="https://coursera.org/verify/EMRGKR5PFUM2" target="_blank" class="link">Verify certificate</a>
+      </div>
+      <div class="card cert reveal">
+        <h3>CODE-A-THON 2.0 2026</h3>
+        <p>Participation certificate, Metaverse (DSO), LPU, 25 Sep 2026</p>
+        <p class="id">ID: SF-CODE26-0FF39F17</p>
+      </div>
+
+    </div>
+
+    <h3 class="sub-title">Planned Certifications</h3>
+    <div class="plan-grid">
+      <div class="plan">C++ Certification <small>NPTEL, goal for 2027</small></div>
+      <div class="plan">Data Analytics Professional Certificate <small>Google (Coursera)</small></div>
+      <div class="plan">Power BI Data Analyst Associate (PL-300) <small>Microsoft</small></div>
+      <div class="plan">Azure AI Apps and Agents Developer Associate (AI-103) <small>Microsoft</small></div>
+    </div>
+
+  </section>
+
+
+  <section id="education" class="section">
+    <h2 class="title">Education and <span>Journey</span></h2>
+
+    <div class="timeline">
+      <div class="item reveal">
+        <span class="date">Jul 2026 - Present</span>
+        <h3>B.Tech, Computer Science and Engineering</h3>
+        <h4>Lovely Professional University, Punjab, India</h4>
+        <p>Aim: 8.5 to 9 CGPA and keep building technology skills.</p>
+      </div>
+      <div class="item reveal">
+        <span class="date">Nov 2026</span>
+        <h3>Predictive Maintenance Node (ECE-120)</h3>
+        <h4>Group project</h4>
+        <p>Made an ESP32 sensor node that checks vibration, temperature and current to spot motor faults early.</p>
+      </div>
+      <div class="item reveal">
+        <span class="date">Sep 2026</span>
+        <h3>CODE-A-THON 2.0 Hackathon</h3>
+        <h4>Participant, organised by Metaverse, LPU</h4>
+        <p>Took part as a member of Team Coder.</p>
+      </div>
+      <div class="item reveal">
+        <span class="date">2024 - 2025</span>
+        <h3>Class 12th: 80.4%</h3>
+        <h4>Shanti Agarwal SVM Inter College, Bareilly</h4>
+      </div>
+      <div class="item reveal">
+        <span class="date">2022 - 2023</span>
+        <h3>Class 10th: 90.33%</h3>
+        <h4>Shanti Agarwal SVM Inter College, Bareilly</h4>
+      </div>
+
+    </div>
+
+    <p class="note">
+      I am just starting out and do not have an internship yet. I am building experience
+      through projects, certificates and hackathons, and I am looking for internships in
+      AI/ML and data analytics.
+    </p>
+
+  </section>
+
+  <section id="contact" class="section dark-bg">
+    <h2 class="title">Get In <span>Touch</span></h2>
+
+    <div class="contact-box">
+      <div class="contact-info reveal">
+        <p>
+          I am open to internships, teamwork and learning chances. Send me a message and
+          I will reply as soon as I can.
+        </p>
+        <ul>
+          <li>Email: <a href="mailto:ramitkrishna334@gmail.com">ramitkrishna334@gmail.com</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/ramit-krishna-90883b445" target="_blank">Ramit Krishna</a></li>
+          <li>GitHub: <a href="https://github.com/ramit-krishna7" target="_blank">ramit-krishna7</a></li>
+          <li>Location: Punjab, India</li>
+        </ul>
+      </div>
+
+      <form id="contactForm" class="contact-form reveal">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <span class="error" id="nameError"></span>
+
+        <label for="email">Your Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <span class="error" id="emailError"></span>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+        <span class="error" id="messageError"></span>
+
+        <button type="submit" class="btn btn-fill">Send Message</button>
+        <p class="done" id="done"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Ramit Krishna</p>
+  </footer>
+
+  <button id="topBtn" class="top-btn">↑</button>
+
+  <script src="MYPORTFOLIO.js"></script>
+</body>
+</html>
